@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Organigramme interactif</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<aside>
+  <h1>Organigramme</h1>
+  <p class="help">Glisse un ou plusieurs noms sur un poste. Tire depuis le point sous un poste vers un autre pour les relier. Clique sur un trait pour le supprimer.</p>
+  <h2>Membres (glisse une pastille sur un poste)</h2>
+  <div class="row"><input id="pn" placeholder="Ajouter un membre" aria-label="Nom du membre"><button id="pa">Ajouter</button></div>
+  <div id="people"></div>
+  <h2>Postes</h2>
+  <div class="row"><input id="tn" placeholder="Intitulé du poste" aria-label="Intitulé du poste"></div>
+  <div class="row"><select id="tp" aria-label="Pôle"></select><button id="ta">Ajouter</button></div>
+  <h2>Vue</h2>
+  <div class="row zoom-controls"><button id="zo" aria-label="Dézoomer">−</button><span id="zl" aria-live="polite">100 %</span><button id="zi" aria-label="Zoomer">+</button></div>
+  <div class="row"><button id="rc">Recentrer</button><button id="rs">Réinitialiser</button></div>
+</aside>
+<main id="cv">
+  <div id="world"><svg id="svg"></svg></div>
+  <div class="tip">Fais glisser le fond pour déplacer toute la structure.</div>
+</main>
+<div id="ghost"></div>
+<script src="js/app.js"></script>
+</body>
+</html>
