@@ -9,7 +9,8 @@
 <body>
 <aside>
   <h1>Organigramme</h1>
-  <p class="help">Glisse les noms sur les postes. Fait le bon choix !!!!!!!!!</h2>
+  <p class="help">Glisse les noms sur les postes. Fait le bon choix !!!!!!!!!</p>
+  <div id="st" class="status">Connexion…</div>
   <div class="row"><input id="pn" placeholder="Ajouter un membre" aria-label="Nom du membre"><button id="pa">Ajouter</button></div>
   <div id="people"></div>
   <h2>Postes</h2>
@@ -17,13 +18,15 @@
   <div class="row"><select id="tp" aria-label="Pôle"></select><button id="ta">Ajouter</button></div>
   <h2>Vue</h2>
   <div class="row zoom-controls"><button id="zo" aria-label="Dézoomer">−</button><span id="zl" aria-live="polite">100 %</span><button id="zi" aria-label="Zoomer">+</button></div>
-  <div class="row"><button id="rc">Recentrer</button><button id="rs">Réinitialiser</button></div>
+  <div class="row"><button id="rc">Recentrer</button><button id="rs" title="Remet l’organigramme de départ pour tout le monde">Version de départ</button></div>
 </aside>
 <main id="cv">
   <div id="world"><svg id="svg"></svg></div>
   <div class="tip">Fais glisser le fond pour déplacer toute la structure.</div>
 </main>
 <div id="ghost"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.js"></script>
+<script src="default.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
